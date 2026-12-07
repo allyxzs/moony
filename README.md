@@ -16,7 +16,7 @@
 
 O **Moony** acompanha as fases da Lua e dá espaço para registrar pequenas observações do céu. Veja a fase do dia, a parcela iluminada, a idade lunar aproximada e os próximos quartos e luas novas/cheias. Um calendário mensal deixa o ciclo visível de relance.
 
-<p align="center"><img src="assets/moony-demo.gif" alt="Demonstração do calendário e das fases lunares do Moony" width="92%"></p>
+<p align="center"><img src="assets/moony-demo.gif" alt="Fases lunares animadas na tela principal do Moony" width="92%"></p>
 
 ## Um observatório pessoal
 
